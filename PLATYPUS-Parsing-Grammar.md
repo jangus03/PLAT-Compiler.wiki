@@ -1,4 +1,6 @@
-Welcome to the PLATYPUS wiki!Original: <program>  -> PLATYPUS {<opt_statements>} 
+PLATYPUS Language:
+
+Original: <program>  -> PLATYPUS {<opt_statements>} 
 
 First set: (<program>) = { KW_T(PLATYPUS) }
 
